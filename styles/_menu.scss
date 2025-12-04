@@ -1,0 +1,21 @@
+.menu {
+
+  padding: 22px 0;
+  border-bottom: 1px solid #f2f2f2;
+
+  @media (max-width: 425px) {
+    padding: 22px 0 12px;
+  }
+
+  &.menu-mb {
+    margin-bottom: 130px;
+
+    @media (max-width: 1024px) {
+      margin-bottom: 50px;
+    }
+
+    @media (max-width: 425px) {
+      margin-bottom: 30px;
+    }
+  }
+}

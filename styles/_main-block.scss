@@ -1,0 +1,106 @@
+.main-block {
+
+  flex: 1 1 auto;
+  position: relative;
+  display: flex;
+  text-align: center;
+  padding: 50px 0;
+
+  @media (max-width: 425px) {
+    padding: 20px 0;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    flex: 1 1 auto;
+
+    .container {
+      height: 100%;
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+
+      @media (max-width: 425px) {
+        min-height: 96vh;
+      }
+    }
+  }
+
+  &__text {
+    color: #fff;
+    position: relative;
+    padding-bottom: 45px;
+    margin: 30px 0;
+
+    &:after {
+      content: '';
+      width: 105px;
+      height: 2px;
+      background-color: #fff;
+      position: absolute;
+      left: 50%;
+      margin-left: -52.5px;
+      bottom: 0;
+    }
+  }
+
+  &__title {
+    font-weight: 900;
+    font-size: 34px;
+    line-height: 40px;
+    text-transform: uppercase;
+    letter-spacing: 5.43px;
+    margin-bottom: 10px;
+
+    @media (max-width: 425px) {
+      font-size: 25px;
+      line-height: 30px;
+    }
+  }
+
+  &__subtitle {
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: 4.15px;
+  }
+
+  &__footer {
+    display: inline-flex;
+    flex-direction: column;
+  }
+
+  &__btn {
+    margin-bottom: 60px;
+
+    @media (max-width: 425px) {
+      margin-bottom: 30px;
+    }
+  }
+
+  &__arrow {
+    position: relative;
+    animation: arrow 1.5s infinite linear;
+    margin-bottom: 10px;
+  }
+
+  &__background {
+    background: linear-gradient(90deg, rgba(144, 53, 177, 0.7), rgba(40, 184, 174, 0.9) 100%),
+    url('../img/bg.jpg') no-repeat center;
+    background-size: cover;
+    filter: brightness(0.5);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+  }
+}
+
+@keyframes arrow {
+  0% {top: 0}
+  50% {top: 15px}
+  100% {top: 0}
+}

@@ -1,0 +1,43 @@
+.footer {
+
+  background-color: #3c3c3c;
+  padding: 45px 0;
+  position: relative;
+  z-index: 3;
+
+  &__body {
+    text-align: center;
+  }
+
+  &__logo {
+    display: inline-block;
+    margin-bottom: 40px;
+  }
+
+  &__menu {
+    text-align: center;
+  }
+
+  &__list {
+    margin-bottom: 35px;
+
+    li {margin: 0 15px;}
+  }
+
+  &__link {
+    color: #a4a4a4;
+    font-size: 14px;
+    font-weight: 400;
+    transition: 0.3s;
+
+    &:hover {
+      color: #fff;
+      transition: 0.3s;
+    }
+  }
+
+  &__copyright {
+    color: #6c6c6c;
+    font-size: 14px;
+  }
+}

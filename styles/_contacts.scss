@@ -1,0 +1,166 @@
+.contacts {
+
+  padding: 180px 0 80px;
+
+  @media (max-width: 1024px) {
+    padding: 80px 0 50px;
+  }
+
+  @media (max-width: 768px) {
+    padding: 30px 0 30px;
+  }
+
+  &__header-block {
+    margin-bottom: 120px;
+
+    @media (max-width: 1024px) {
+      margin-bottom: 50px;
+    }
+
+    @media (max-width: 768px) {
+      margin-bottom: 30px;
+    }
+  }
+
+  &__body {
+    display: flex;
+    margin: 0 -25px;
+
+    @media (max-width: 768px) {
+      display: block;
+    }
+  }
+
+  &__column {
+    flex: 0 1 50%;
+    padding: 0 25px;
+  }
+
+  &__form {
+    text-align: right;
+
+    @media (max-width: 768px) {
+      text-align: left;
+      margin-bottom: 30px;
+    }
+  }
+
+  &__form-body {
+    display: inline-block;
+    width: 100%;
+    max-width: 385px;
+
+    @media (max-width: 768px) {
+      max-width: none;
+      display: block;
+    }
+  }
+
+  &__form-row {
+    display: flex;
+    margin: 0 -15px 70px -15px;
+
+    @media (max-width: 768px) {
+      margin-bottom: 30px;
+    }
+
+    @media (max-width: 425px) {
+      display: block;
+    }
+  }
+
+  &__form-column {
+    flex: 0 1 50%;
+    padding: 0 15px;
+
+    @media (max-width: 425px) {
+      &:first-child {margin-bottom: 30px;}
+    }
+  }
+
+  &__form-label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: left;
+    text-transform: uppercase;
+  }
+
+  &__form-btn {
+    margin-top: 35px;
+
+    @media (max-width: 768px) {
+      display: block;
+      width: 100%;
+    }
+  }
+
+  &__content {
+    max-width: 260px;
+
+    @media (max-width: 768px) {
+      max-width: none;
+    }
+  }
+
+  &__text {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 26px;
+    margin-bottom: 35px;
+  }
+
+  &__name {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  &__social {
+    display: flex;
+    margin-bottom: 15px;
+  }
+
+  &__social-item {
+    margin-right: 15px;
+  }
+
+  &__email {
+    font-size: 14px;
+
+    a {
+      font-weight: 700;
+      color: #000;
+
+      &:hover {text-decoration: underline;}
+    }
+  }
+}
+
+.input {
+  box-sizing: border-box;
+  position: relative;
+  border-radius: 0;
+  width: 100%;
+  display: block;
+  height: 50px;
+  padding: 0 20px;
+  border-top: 1px solid #000;
+  background-color: #f8f7f7;
+  color: #000;
+  font-size: 15px;
+
+  &:focus {
+    border-color: #28b8ae;
+  }
+
+  &.error {
+    border-color: red;
+  }
+}
+
+textarea.input {
+  resize: none;
+  padding: 10px 20px;
+  height: 117px;
+}

@@ -1,0 +1,169 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  @media (max-width: 1280px) {
+    max-width: 1000px;
+  }
+
+  @media (max-width: 1024px) {
+    max-width: 750px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: none;
+    padding: 0 10px;
+  }
+}
+
+.wrapper {
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn {
+  display: inline-block;
+  height: 47px;
+  padding: 0 42px;
+  line-height: 44px;
+  background-color: transparent;
+  text-transform: uppercase;
+  font-size: 16px;
+  letter-spacing: 0.67px;
+  position: relative;
+
+  @media (max-width: 425px) {
+    font-size: 14px;
+  }
+
+  &:after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transform: scale(0);
+    transition: 0.4s;
+  }
+
+  &.btn--white {
+    border: 1px solid #fff;
+    color: #fff;
+
+    &:after {
+      background-color: #fff;
+    }
+  }
+
+  &.btn--black {
+    border: 1px solid #000;
+    color: #000;
+
+    &:after {
+      background-color: #000;
+    }
+  }
+
+  span {
+    transition: 0.4s;
+    position: relative;
+    z-index: 1;
+  }
+
+  &:hover {
+
+    &.btn--white {
+      color: #000;
+    }
+    &.btn--black {
+      color: #fff;
+    }
+    &:after {
+      transform: scale(1);
+    }
+  }
+}
+
+.header-block {
+  text-align: center;
+}
+
+.title {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 8.95px;
+  text-transform: uppercase;
+  position: relative;
+  padding-bottom: 30px;
+
+  @media (max-width: 425px) {
+    font-size: 25px;
+  }
+
+  &:after {
+    content: '';
+    width: 81px;
+    height: 1px;
+    background-color: #000;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    margin-left: -40.5px;
+  }
+}
+
+.nav-list {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @media (max-width: 425px) {
+    flex-wrap: wrap;
+  }
+
+  li {
+    margin: 0 25px;
+
+    @media (max-width: 768px) {
+      margin: 0 15px 10px;
+    }
+  }
+}
+
+.nav-item {
+  color: #3c3c3c;
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: 0.3s;
+  cursor: pointer;
+
+  @media (max-width: 425px) {
+    font-size: 14px;
+  }
+
+  &:hover {
+    color: #ada074;
+    transition: 0.3s;
+  }
+
+  &.active {
+    color: #ada074;
+  }
+}
